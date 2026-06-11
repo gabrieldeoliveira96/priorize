@@ -1,0 +1,24 @@
+{
+  "name": "Prioriza - Gestao de Tempo",
+  "short_name": "Prioriza",
+  "description": "Acolha demandas, priorize por impacto e monte seu plano do dia.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#e8fbff",
+  "theme_color": "#e8fbff",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/maskable-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
